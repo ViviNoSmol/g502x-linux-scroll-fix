@@ -11,3 +11,10 @@ MatchBus=usb
 MatchVendor=0x046D
 MatchProduct=0x409F
 AttrEventCode=-REL_WHEEL_HI_RES;-REL_HWHEEL_HI_RES;
+
+[Logitech G502]
+MatchUdevType=mouse
+MatchBus=usb
+MatchVendor=0x046D
+MatchProduct=0x407F
+AttrEventCode=-REL_WHEEL_HI_RES;-REL_HWHEEL_HI_RES;
